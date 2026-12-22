@@ -105,9 +105,10 @@ function Footer() {
   );
 }
 
+// Sits above the LeadChat launcher (60px, 20px from the corner; 16px on phones), centred on it.
 function FloatingActions() {
   return (
-    <div className="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+    <div className="fixed bottom-[88px] right-[22px] z-40 flex flex-col gap-3 min-[481px]:bottom-[92px] min-[481px]:right-[26px]">
       <a href={`tel:${SITE.phone}`} aria-label="Call"
         className="flex h-12 w-12 items-center justify-center rounded-full bg-navy text-gold shadow-xl ring-1 ring-white/10 transition hover:scale-105">
         <Phone className="h-5 w-5" />

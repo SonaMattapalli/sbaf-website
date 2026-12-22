@@ -17,5 +17,15 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+    <!-- LeadChat chat widget. Loaded after the page finishes so it never slows the first paint. -->
+    <script>
+      window.addEventListener('load', function () {
+        var s = document.createElement('script');
+        s.src = 'https://leadchat-eta.vercel.app/widget.js';
+        s.async = true;
+        s.setAttribute('data-bot-id', '7b2a16af-9ee7-4a6d-9d4b-a9645a1a9cf6');
+        document.body.appendChild(s);
+      });
+    </script>
   </body>
 </html>

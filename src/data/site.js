@@ -40,6 +40,7 @@ export const NAV = [
   { to: '/products', label: 'Products' },
   { to: '/faq', label: 'FAQ' },
   { to: '/grievance-redressal', label: 'Grievance Redressal' },
+  { to: '/policies', label: 'Policies' },
   { to: '/contact', label: 'Contact Us' },
 ];
 

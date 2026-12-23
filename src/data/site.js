@@ -142,3 +142,18 @@ export const GRIEVANCE_LEVELS = [
   { level: 2, title: 'Nodal Officer', name: 'Krishna Aditya', designation: 'Nodal Officer', email: 'nodalofficer@sbaf.in' },
   { level: 3, title: 'Director', name: 'M Suresh Kumar', designation: 'Director', email: 'sureshkumar@sbaf.in' },
 ];
+
+// Board-approved policies, shown on the Policies page. PDFs live in public/documents.
+// Add `teluguFile` to a policy to show its తెలుగు button.
+export const POLICIES = [
+  { file: '01-fair-practices-code.pdf', title: 'Fair Practices Code', text: 'Our standards for applications, loan terms, disbursement, document return and customer privacy.' },
+  { file: '02-grievance-redressal-policy.pdf', title: 'Grievance Redressal Policy', text: 'How to lodge a complaint, how it is escalated, and how to approach RBI.' },
+  { file: '03-interest-rate-and-charges-policy.pdf', title: 'Interest Rate and Charges Policy', text: 'Interest rates and service charges, and how rates are decided.' },
+  { file: '04-policy-on-penal-charges.pdf', title: 'Policy on Penal Charges', text: 'When penal charges apply and how much they are.' },
+  { file: '05-credit-policy-vehicle-loans.pdf', title: 'Credit Policy – Vehicle Loans', text: 'How vehicle loans are assessed, sanctioned and monitored.' },
+  { file: '06-policy-on-loans-to-directors-senior-officers-and-relatives.pdf', title: 'Policy on Loans to Directors, Senior Officers and Relatives', text: 'Rules and approvals for loans to related borrowers.' },
+  { file: '07-kyc-and-aml-policy.pdf', title: 'KYC and AML Policy', text: 'Customer identification and anti-money laundering checks.' },
+  { file: '08-collection-recovery-agent-and-vehicle-repossession-policy.pdf', title: 'Collection, Recovery Agent and Vehicle Repossession Policy', text: 'How dues are collected, and the steps before and after a vehicle is repossessed.' },
+  { file: '09-code-of-conduct-for-dsas-dmas-and-recovery-agents.pdf', title: 'Code of Conduct for DSAs, DMAs and Recovery Agents', text: 'Conduct required of everyone who acts on our behalf.' },
+  { file: '10-outsourcing-policy.pdf', title: 'Policy on Outsourcing of Financial Services', text: 'How we select and monitor service providers.' },
+];

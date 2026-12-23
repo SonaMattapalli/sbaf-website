@@ -1,6 +1,7 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { AnimatePresence, m } from 'framer-motion';
-import { ChevronDown, ArrowDown, User, BadgeCheck, Mail } from 'lucide-react';
+import { ChevronDown, ArrowDown, ArrowRight, FileText, User, BadgeCheck, Mail } from 'lucide-react';
 import { PageHero, Reveal, SectionHeading } from '../components/ui';
 import { GRIEVANCE_LEVELS, SITE } from '../data/site';
 
@@ -85,6 +86,17 @@ export default function Grievance() {
               </ol>
             </Reveal>
           </div>
+
+          <Reveal className="mt-8">
+            <Link to="/policies" className="group flex items-center gap-4 rounded-3xl bg-white p-5 shadow-sm transition hover:shadow-lg sm:p-6">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gold/15 text-gold"><FileText className="h-5 w-5" /></span>
+              <span className="flex-1">
+                <span className="block font-heading text-lg font-bold text-navy">Policies</span>
+                <span className="mt-0.5 block text-sm text-slate-600">Read our Fair Practices Code, Grievance Redressal Policy and other policies.</span>
+              </span>
+              <ArrowRight aria-hidden="true" className="h-5 w-5 text-navy transition group-hover:translate-x-1" />
+            </Link>
+          </Reveal>
         </div>
       </section>
     </>

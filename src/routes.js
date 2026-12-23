@@ -7,6 +7,7 @@ const loaders = {
   '/faq': () => import('./pages/Faq'),
   '/contact': () => import('./pages/Contact'),
   '/grievance-redressal': () => import('./pages/Grievance'),
+  '/policies': () => import('./pages/Policies'),
 };
 
 export const PAGES = Object.fromEntries(Object.entries(loaders).map(([path, load]) => [path, lazy(load)]));

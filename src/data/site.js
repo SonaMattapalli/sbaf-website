@@ -137,10 +137,22 @@ export const FAQS = [
   ]},
 ];
 
+// Escalation matrix from the Board-approved Grievance Redressal Policy (paragraph 4). Keep in step with the PDF.
 export const GRIEVANCE_LEVELS = [
-  { level: 1, title: 'Customer Support', email: 'support@sbaf.in' },
-  { level: 2, title: 'Nodal Officer', name: 'Krishna Aditya', designation: 'Nodal Officer', email: 'nodalofficer@sbaf.in' },
-  { level: 3, title: 'Director', name: 'M Suresh Kumar', designation: 'Director', email: 'sureshkumar@sbaf.in' },
+  { level: 1, title: 'Branch Manager / Customer Service Desk', short: 'Customer Service Desk',
+    when: 'Start here with any complaint.', timeline: 'Resolved within 7 working days of receipt',
+    email: SITE.email, phone: SITE.phoneDisplay },
+  { level: 2, title: 'Grievance Redressal Officer', name: 'M. Krishna Aditya', designation: 'Grievance Redressal Officer',
+    when: 'If you are not satisfied with the Level 1 response, or receive no response within 7 working days.', timeline: 'Resolved within 15 days of escalation',
+    email: 'nodalofficer@sbaf.in', phone: SITE.phoneDisplay, address: SITE.office },
+  { level: 3, title: 'Chief Executive Officer / Whole-time Director', name: 'M Suresh Kumar', designation: 'Director',
+    when: "If you are not satisfied with the Grievance Redressal Officer's response.", timeline: 'Final response within 30 days of the original complaint',
+    email: 'sureshkumar@sbaf.in' },
+  { level: 4, title: 'Reserve Bank of India', short: 'Reserve Bank of India',
+    when: 'If your complaint is not resolved within one month, or you are dissatisfied with our reply.',
+    portal: 'https://cms.rbi.org.in',
+    post: 'Centralised Receipt and Processing Centre, Reserve Bank of India, 4th Floor, Sector 17, Chandigarh – 160017',
+    regionalOffice: 'Department of Supervision, Reserve Bank of India, 6-1-56, Secretariat Road, Saifabad, Hyderabad, Telangana – 500004' },
 ];
 
 // Board-approved policies, shown on the Policies page. PDFs live in public/documents.

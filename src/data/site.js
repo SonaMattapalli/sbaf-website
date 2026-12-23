@@ -10,7 +10,8 @@ export const SITE = {
   whatsappMessage: 'Hi SBAF, నాకు టూ-వీలర్ లోన్ గురించి వివరాలు కావాలి.',
   phoneDisplay: '+91 91544 96699',
   email: 'support@sbaf.in',
-  office: '87-1-21/2, Ward No. 31, Ayyappa Nagar, Rajahmundry, Andhra Pradesh',
+  // Registered office, exactly as printed in the Board-approved policy documents.
+  office: '87-1 -21 12, Ayyappanagar, Revenue, Ward No 31, East Godavari, Rajahmundry, India - 533101',
   hours: '10:00 AM – 6:00 PM',
   social: { facebook: '#', instagram: '#', twitter: '#', linkedin: '#' },
 };

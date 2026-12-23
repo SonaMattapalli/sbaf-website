@@ -24,7 +24,7 @@ export default function Contact() {
   const cards = [
     [Phone, 'Phone', SITE.phoneDisplay],
     [Mail, 'Email', SITE.email],
-    [MapPin, 'Office Address', SITE.office],
+    [MapPin, 'Registered Office', SITE.office],
     [Clock, 'Customer Support', SITE.hours],
   ];
   return (

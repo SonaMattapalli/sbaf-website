@@ -157,10 +157,6 @@ export const GRIEVANCE_LEVELS = [
     regionalOffice: 'Department of Supervision, Reserve Bank of India, 6-1-56, Secretariat Road, Saifabad, Hyderabad, Telangana – 500004' },
 ];
 
-// Set to true once the Telugu translations have been reviewed and public/documents/te is committed.
-// Until then the language switch only appears when running the site locally.
-export const TELUGU_POLICIES_LIVE = false;
-
 // Board-approved policies, shown on the Policies page.
 // PDFs live in public/documents (English) and public/documents/te (Telugu, same file names).
 export const POLICIES = [

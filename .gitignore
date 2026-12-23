@@ -25,6 +25,3 @@ dist-ssr
 
 # Local Claude Code / editor settings
 .claude/
-
-# Telugu policy drafts: keep out of the public repo until reviewed (then delete this line)
-public/documents/te/

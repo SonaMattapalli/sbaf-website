@@ -1,15 +1,14 @@
 import { useSearchParams } from 'react-router-dom';
 import { ExternalLink } from 'lucide-react';
 import { PageHero, Reveal } from '../components/ui';
-import { POLICIES, SITE, TELUGU_POLICIES_LIVE } from '../data/site';
-
-const showSwitch = TELUGU_POLICIES_LIVE || import.meta.env.DEV;
+import { POLICIES, SITE } from '../data/site';
 
 const COPY = {
   en: { eyebrow: 'Customer Protection', title: 'Policies', view: 'View PDF', folder: 'documents',
     text: `The Fair Practices Code and other policies of ${SITE.legalName}, approved by the Board and effective from 16 October 2026.` },
   te: { eyebrow: 'కస్టమర్ రక్షణ', title: 'విధానాలు', view: 'PDF చూడండి', folder: 'documents/te',
-    text: `${SITE.legalName} యొక్క న్యాయమైన పద్ధతుల నియమావళి మరియు ఇతర విధానాలు. వీటిని బోర్డు ఆమోదించింది; ఇవి 16 అక్టోబర్ 2026 నుండి అమలులో ఉన్నాయి.` },
+    text: `${SITE.legalName} యొక్క న్యాయమైన పద్ధతుల నియమావళి మరియు ఇతర విధానాలు. వీటిని బోర్డు ఆమోదించింది; ఇవి 16 అక్టోబర్ 2026 నుండి అమలులో ఉన్నాయి.`,
+    note: 'గమనిక: ఇది సౌలభ్యం కోసం ఇచ్చిన తెలుగు అనువాదం. తెలుగు మరియు ఇంగ్లీషు ప్రతుల మధ్య ఏదైనా తేడా ఉంటే, బోర్డు ఆమోదించిన ఇంగ్లీషు ప్రతే వర్తిస్తుంది.' },
 };
 
 function LanguageSwitch({ lang, onChange }) {
@@ -28,7 +27,7 @@ function LanguageSwitch({ lang, onChange }) {
 export default function Policies() {
   // The language is kept in the address (/policies?lang=te) so the Telugu page can be shared as a link.
   const [params, setParams] = useSearchParams();
-  const lang = showSwitch && params.get('lang') === 'te' ? 'te' : 'en';
+  const lang = params.get('lang') === 'te' ? 'te' : 'en';
   const copy = COPY[lang];
 
   return (
@@ -37,7 +36,8 @@ export default function Policies() {
 
       <section className="py-16">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
-          {showSwitch && <LanguageSwitch lang={lang} onChange={(code) => setParams(code === 'te' ? { lang: 'te' } : {}, { replace: true })} />}
+          <LanguageSwitch lang={lang} onChange={(code) => setParams(code === 'te' ? { lang: 'te' } : {}, { replace: true })} />
+          {copy.note && <p className="mb-6 rounded-2xl border border-gold/40 bg-gold/10 px-5 py-4 text-sm leading-relaxed text-navy">{copy.note}</p>}
           <ul className="space-y-4">
             {POLICIES.map((p) => {
               const { title, text } = lang === 'te' ? p.te : p;

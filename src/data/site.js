@@ -3,6 +3,7 @@ export const SITE = {
   name: 'SBAF',
   tagline: 'SB Asset Finance',
   legalName: 'SB Asset Finance Private Limited',
+  cin: 'U64990AP2025PTC119447',
   slogan: 'Finance That Moves You Forward',
   branch: 'Rajahmundry',
   phone: '+919154496699',

@@ -64,7 +64,7 @@ const socialIcons = {
 function Footer() {
   const cols = [
     { h: 'Company', links: [['About Us', '/about-us'], ['Products', '/products'], ['Contact Us', '/contact']] },
-    { h: 'Support', links: [['FAQ', '/faq'], ['Grievance Redressal', '/grievance-redressal'], ['Policies', '/policies'], ['Privacy Policy', '/'], ['Terms & Conditions', '/']] },
+    { h: 'Support', links: [['FAQ', '/faq'], ['Grievance Redressal', '/grievance-redressal'], ['Policies', '/policies'], ['Privacy Policy', '/privacy-policy'], ['Terms & Conditions', '/terms-and-conditions']] },
     { h: 'Products', links: [['New Two-Wheeler Finance', '/products#new'], ['Pre-Owned Two-Wheeler Finance', '/products#pre-owned']] },
   ];
   return (

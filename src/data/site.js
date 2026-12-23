@@ -155,17 +155,31 @@ export const GRIEVANCE_LEVELS = [
     regionalOffice: 'Department of Supervision, Reserve Bank of India, 6-1-56, Secretariat Road, Saifabad, Hyderabad, Telangana – 500004' },
 ];
 
-// Board-approved policies, shown on the Policies page. PDFs live in public/documents.
-// Add `teluguFile` to a policy to show its తెలుగు button.
+// Set to true once the Telugu translations have been reviewed and public/documents/te is committed.
+// Until then the language switch only appears when running the site locally.
+export const TELUGU_POLICIES_LIVE = false;
+
+// Board-approved policies, shown on the Policies page.
+// PDFs live in public/documents (English) and public/documents/te (Telugu, same file names).
 export const POLICIES = [
-  { file: '01-fair-practices-code.pdf', title: 'Fair Practices Code', text: 'Our standards for applications, loan terms, disbursement, document return and customer privacy.' },
-  { file: '02-grievance-redressal-policy.pdf', title: 'Grievance Redressal Policy', text: 'How to lodge a complaint, how it is escalated, and how to approach RBI.' },
-  { file: '03-interest-rate-and-charges-policy.pdf', title: 'Interest Rate and Charges Policy', text: 'Interest rates and service charges, and how rates are decided.' },
-  { file: '04-policy-on-penal-charges.pdf', title: 'Policy on Penal Charges', text: 'When penal charges apply and how much they are.' },
-  { file: '05-credit-policy-vehicle-loans.pdf', title: 'Credit Policy – Vehicle Loans', text: 'How vehicle loans are assessed, sanctioned and monitored.' },
-  { file: '06-policy-on-loans-to-directors-senior-officers-and-relatives.pdf', title: 'Policy on Loans to Directors, Senior Officers and Relatives', text: 'Rules and approvals for loans to related borrowers.' },
-  { file: '07-kyc-and-aml-policy.pdf', title: 'KYC and AML Policy', text: 'Customer identification and anti-money laundering checks.' },
-  { file: '08-collection-recovery-agent-and-vehicle-repossession-policy.pdf', title: 'Collection, Recovery Agent and Vehicle Repossession Policy', text: 'How dues are collected, and the steps before and after a vehicle is repossessed.' },
-  { file: '09-code-of-conduct-for-dsas-dmas-and-recovery-agents.pdf', title: 'Code of Conduct for DSAs, DMAs and Recovery Agents', text: 'Conduct required of everyone who acts on our behalf.' },
-  { file: '10-outsourcing-policy.pdf', title: 'Policy on Outsourcing of Financial Services', text: 'How we select and monitor service providers.' },
+  { file: '01-fair-practices-code.pdf', title: 'Fair Practices Code', text: 'Our standards for applications, loan terms, disbursement, document return and customer privacy.',
+    te: { title: 'న్యాయమైన పద్ధతుల నియమావళి', text: 'దరఖాస్తులు, రుణ నిబంధనలు, రుణ విడుదల, పత్రాల వాపసు మరియు కస్టమర్ గోప్యతపై మా ప్రమాణాలు.' } },
+  { file: '02-grievance-redressal-policy.pdf', title: 'Grievance Redressal Policy', text: 'How to lodge a complaint, how it is escalated, and how to approach RBI.',
+    te: { title: 'ఫిర్యాదుల పరిష్కార విధానం', text: 'ఫిర్యాదు ఎలా చేయాలి, దానిని పై స్థాయికి ఎలా తీసుకువెళ్ళాలి, RBI ని ఎలా సంప్రదించాలి.' } },
+  { file: '03-interest-rate-and-charges-policy.pdf', title: 'Interest Rate and Charges Policy', text: 'Interest rates and service charges, and how rates are decided.',
+    te: { title: 'వడ్డీ రేటు మరియు ఛార్జీల విధానం', text: 'వడ్డీ రేట్లు, సేవా ఛార్జీలు, మరియు రేట్లను ఎలా నిర్ణయిస్తారు.' } },
+  { file: '04-policy-on-penal-charges.pdf', title: 'Policy on Penal Charges', text: 'When penal charges apply and how much they are.',
+    te: { title: 'జరిమానా ఛార్జీల విధానం', text: 'జరిమానా ఛార్జీలు ఎప్పుడు వర్తిస్తాయి, అవి ఎంత.' } },
+  { file: '05-credit-policy-vehicle-loans.pdf', title: 'Credit Policy – Vehicle Loans', text: 'How vehicle loans are assessed, sanctioned and monitored.',
+    te: { title: 'క్రెడిట్ పాలసీ – వాహన రుణాలు', text: 'వాహన రుణాలను ఎలా మదింపు చేస్తారు, మంజూరు చేస్తారు మరియు పర్యవేక్షిస్తారు.' } },
+  { file: '06-policy-on-loans-to-directors-senior-officers-and-relatives.pdf', title: 'Policy on Loans to Directors, Senior Officers and Relatives', text: 'Rules and approvals for loans to related borrowers.',
+    te: { title: 'డైరెక్టర్లు, సీనియర్ అధికారులు మరియు వారి బంధువులకు రుణాల విధానం', text: 'సంబంధిత రుణగ్రహీతలకు ఇచ్చే రుణాల నియమాలు మరియు ఆమోదాలు.' } },
+  { file: '07-kyc-and-aml-policy.pdf', title: 'KYC and AML Policy', text: 'Customer identification and anti-money laundering checks.',
+    te: { title: 'KYC మరియు మనీ లాండరింగ్ నిరోధక (AML) విధానం', text: 'కస్టమర్ గుర్తింపు మరియు మనీ లాండరింగ్ నిరోధక తనిఖీలు.' } },
+  { file: '08-collection-recovery-agent-and-vehicle-repossession-policy.pdf', title: 'Collection, Recovery Agent and Vehicle Repossession Policy', text: 'How dues are collected, and the steps before and after a vehicle is repossessed.',
+    te: { title: 'వసూళ్లు, రికవరీ ఏజెంట్ మరియు వాహన స్వాధీన విధానం', text: 'బకాయిలను ఎలా వసూలు చేస్తారు, వాహన స్వాధీనానికి ముందు, తర్వాత పాటించే దశలు.' } },
+  { file: '09-code-of-conduct-for-dsas-dmas-and-recovery-agents.pdf', title: 'Code of Conduct for DSAs, DMAs and Recovery Agents', text: 'Conduct required of everyone who acts on our behalf.',
+    te: { title: 'DSAలు, DMAలు మరియు రికవరీ ఏజెంట్ల ప్రవర్తనా నియమావళి', text: 'మా తరఫున పనిచేసే ప్రతి ఒక్కరూ పాటించవలసిన ప్రవర్తన.' } },
+  { file: '10-outsourcing-policy.pdf', title: 'Policy on Outsourcing of Financial Services', text: 'How we select and monitor service providers.',
+    te: { title: 'ఆర్థిక సేవల అవుట్‌సోర్సింగ్ విధానం', text: 'సేవా ప్రదాతలను ఎలా ఎంచుకుంటాము మరియు పర్యవేక్షిస్తాము.' } },
 ];
